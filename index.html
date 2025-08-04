@@ -1,30 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        *{
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        .container{
-            width:100vw;
-            height: 100vh;
-           
-            background-image: linear-gradient( 180.7deg,  rgba(0,213,255,1) 2.5%, rgba(79,255,255,1) 97.7% );
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Abdullah | Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style1.css">
+ 
 </head>
 <body>
-    <div class="container">
 
-    
+  <header>
+    <img src="png.jpg" alt="Md Abdullah">
+    <h1>MD ABDULLAH</h1>
+    <p>IT Student | Web Developer | Problem Solver</p>
+  </header>
+
+  <div class="mainbox">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m an Information Technology student at Global Institute of Technology, Jaipur with over 2 years of experience in web development. I enjoy solving complex problems, building useful applications, and continuously learning new technologies.</p>
+    </section>
+  </div>
+
+  <section id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="row">
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-c-plain colored"></i></div><p class="mt-2 fw-bold">C</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-cplusplus-plain colored"></i></div><p class="mt-2 fw-bold">C++</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-java-plain colored"></i></div><p class="mt-2 fw-bold">Java</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-python-plain colored"></i></div><p class="mt-2 fw-bold">Python</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-html5-plain colored"></i></div><p class="mt-2 fw-bold">HTML</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-css3-plain colored"></i></div><p class="mt-2 fw-bold">CSS</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-mysql-plain colored"></i></div><p class="mt-2 fw-bold">SQL</p></div>
+        <div class="col-md-3 col-6"><div class="skill-circle"><i class="devicon-googlecloud-plain colored"></i></div><p class="mt-2 fw-bold">Leadership</p></div>
+      </div>
     </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project">
+        <h3>World Clock App</h3>
+        <p>A real-time world clock with timezone search using JavaScript and WorldTime API.</p>
+        <img src="clock.jpeg" alt="World Clock Project">
+      </div>
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A responsive portfolio website to showcase my work, skills, and contact info.</p>
+        <img src="image.png" alt="Portfolio Website">
+      </div>
+      <div class="project">
+        <h3>Voice Assistant (Jarvis)</h3>
+        <p>Built a Python-based voice assistant leveraging pyttsx3 and speech recognition for browser automation, clock, and music control.</p>
+        <img src="voice.png" alt="Voice Assistant Project">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <a href="https://www.instagram.com/md_abdullah63"><i class="fab fa-instagram"></i></a>
+    <a href="https://x.com/Md_Abdullah63"><i class="fab fa-twitter"></i></a>
+    <a href="https://www.linkedin.com/in/mdabdullah63"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://github.com/mdabdullah63"><i class="fab fa-github"></i></a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Md Abdullah. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
